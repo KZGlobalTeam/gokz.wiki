@@ -1,4 +1,3 @@
-# SaveLoc #
 This plugin allows players to save/load locations that preserve position, angles, and velocity.
 
 ## Information ##
