@@ -8,7 +8,7 @@ You may bring up the mode selection menu by typing `!mode` in chat. There are al
 
 | Mechanic | Vanilla | SimpleKZ | KZTimer | Description |
 |---:|:---:|:---:|:---:|:---|
-| Perfect Bunnyhop Ticks | 1 | 2 | 1 | Maximum ticks on ground for perfect bunnyhop |
+| Perfect Bunnyhop Ticks | 1 | 2.5 | 1 | Maximum ticks on ground for perfect bunnyhop |
 | Perfect Bunnyhop Speed | Normal | Formula | 380 Cap | Speed after perfect bunnyhop |
 | Prestrafe | None | SimpleKZ | KZTimer | Ground prestrafe mechanic |
 | Crouchjump Nerf | No | Yes | Yes | Removal of tick-perfect crouchjumps |
