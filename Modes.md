@@ -1,5 +1,3 @@
-# Modes
-
 Modes are different sets of movement mechanics that you can choose from.
 
 Server owners may freely remove modes by disabling their respective plugin. The mode plugins may also be used independently to apply that mode's movement mechanics to all players e.g. for HnS servers.
