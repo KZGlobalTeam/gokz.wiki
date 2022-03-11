@@ -6,7 +6,7 @@ If there is any information you would like to see added, please let us know via 
 
 # Directory
 
-### [Release Notes](Release Notes)
+### [Changelog](Changelog)
 
 ### [Modes](Modes)
 
@@ -14,6 +14,6 @@ If there is any information you would like to see added, please let us know via 
 
 ### [SaveLoc](SaveLoc)
 
-### [Mapping API](Mapping)
+### [Mapping API](Mapping-API)
 
 ### [Related Links](Related Links)
