@@ -60,7 +60,7 @@ Course starts mark where players will be teleported when using the following com
 
 ## Mapping API FGD
 
-For the following features you will need the [kz_mapping_api.fgd](https://github.com/KZGlobalTeam/gokz/blob/master/kz_mapping_api.fgd) file.
+For the following features you will need the [kz_mapping_api.fgd](https://raw.githubusercontent.com/KZGlobalTeam/gokz/master/kz_mapping_api.fgd) file.
 
 **IMPORTANT:** None of the features work without the gokz-core plugin.
 
