@@ -163,6 +163,7 @@ If you need to reset bhop triggers manually, then you can use the `climb_bhop_re
 - Create a [trigger_multiple](https://developer.valvesoftware.com/wiki/trigger_multiple "Valve Developer Wiki reference") entity.
 - Name the entity as `climb_anti_bhop`
 - **IMPORTANT! This trigger can be bypassed by a jumpbug and lag. You have to make this trigger at least 16 units thick to prevent that.**
+- **IMPORTANT! It can also be bypassed by jumping into a teleport trigger and bhopping when you get TP'd (also called triggerhopping). This happens if the teleport destination is inside an antibhop trigger and the destination is 2 units or less above the ground. To fix this, make sure that the teleport destination is 4 units or more above the ground!**
 - Optionally change `KZ | Anti Bhop | Time` - A delay of 0 means that jumping is always disabled in this trigger. The delay timer starts when you're on the ground inside the trigger.
 
 ### climb_anti_jumpstat
