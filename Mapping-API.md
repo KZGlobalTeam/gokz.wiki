@@ -62,7 +62,7 @@ Course starts mark where players will be teleported when using the following com
 
 For the following features you will need the [kz_mapping_api.fgd](https://raw.githubusercontent.com/KZGlobalTeam/gokz/master/kz_mapping_api.fgd) file.
 
-**IMPORTANT:** None of the features work without the gokz-core plugin.
+**IMPORTANT: None of the following features work without GOKZ that's older than version 3.0.0!**
 
 After opening the above link for the .fgd, right click on the page and click `Save As` and save it to somewhere safe. Make sure to change the file extension to `.fgd` if it's `.fgd.txt` or something else, otherwise hammer won't be able to open it.
 
